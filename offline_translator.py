@@ -78,7 +78,7 @@ def apply_translations(data, translation_map):
     else:
         return data
 
-def translate_batch(text_list, batch_size=8):
+def translate_batch(text_list, batch_size=32):
     """
     NLLB 모델을 이용한 배치 번역
     """
