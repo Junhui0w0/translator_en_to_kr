@@ -91,7 +91,7 @@ def create_translated_resource_pack_parallel(root_dir, output_zip_name="translat
 
     # 2. 병렬 번역 수행
     # AI 모델은 메모리를 많이 쓰므로 스레드를 3개 정도로 제한 (안정성)
-    max_workers = 1
+    max_workers = 2
     print(f"=== 2단계: AI 오프라인 병렬 번역 시작 (Worker: {max_workers}) ===")
     
     completed_count = 0
